@@ -15,8 +15,9 @@
   <meta name="apple-mobile-web-app-title" content="DORRY AI" />
   <meta name="theme-color" content="#faf8f5" />
 
-  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1wwl-Zj-CnpfewAGqGtVb02HlU1LBem1I=s256" />
-  <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1wwl-Zj-CnpfewAGqGtVb02HlU1LBem1I=s512" />
+  <!-- Favicon & Icon App trên iPhone/Android lấy từ tệp logo mới -->
+  <link rel="icon" type="image/jpeg" href="https://lh3.googleusercontent.com/d/1t5Fg-J3sPc9wJJmoRUNamO0g77FcwkeS=s256" />
+  <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1t5Fg-J3sPc9wJJmoRUNamO0g77FcwkeS=s512" />
 
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -35,14 +36,18 @@
     }
 
     .brand-logo-wrap {
-      width: 150px; height: 150px;
+      width: 132px; height: 132px;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1.5px solid rgba(180, 130, 50, 0.25);
+      box-shadow: 0 14px 32px rgba(180, 130, 50, 0.16);
       display: flex; align-items: center; justify-content: center;
-      margin-bottom: 12px;
+      margin-bottom: 20px;
       animation: floatLogo 2.4s ease-in-out infinite;
     }
     .brand-logo-wrap img {
-      width: 100%; height: 100%; object-fit: contain; display: block;
-      filter: drop-shadow(0 10px 20px rgba(180, 130, 50, 0.14));
+      width: 100%; height: 100%; object-fit: cover; display: block;
     }
     @keyframes floatLogo {
       0%, 100% { transform: translateY(0px); }
@@ -82,7 +87,7 @@
   <div id="splash">
     <div class="brand-logo-wrap">
       <img
-        src="https://lh3.googleusercontent.com/d/1wwl-Zj-CnpfewAGqGtVb02HlU1LBem1I=s500"
+        src="https://lh3.googleusercontent.com/d/1t5Fg-J3sPc9wJJmoRUNamO0g77FcwkeS=s500"
         alt="Ga Gối Dorry Logo"
       />
     </div>
@@ -92,7 +97,7 @@
   </div>
 
   <iframe
-    src="https://script.google.com/macros/s/AKfycbxcQ9mNSEydVWPqgwS4KKw3jmZ-ISnhB__nWnyXlO6kXT6FjAH6YZRGSIjRu1vnB3tZ/exec"
+    src="https://script.google.com/macros/s/AKfycbxcQ9mNSEydVWPqgWS4KKw3jmZ-ISnhB__nWnyXlO6kXT6FjAH6YZRGSIjRu1vnB3tZ/exec"
     allow="camera; microphone; clipboard-read; clipboard-write"
     onload="const s=document.getElementById('splash'); s.style.opacity='0'; s.style.visibility='hidden'; setTimeout(()=>s.remove(), 400);"
     allowfullscreen>
